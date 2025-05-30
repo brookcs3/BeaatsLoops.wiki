@@ -1,5 +1,4 @@
-
-
+ 
 ## Core Concept
 Transform individual audio loops (up to 12-second maximum) into full musical compositions through tag-based sequencing and spatial scroll navigation. Users can create "faux songs" through two methods:
 1. **Music Box Sequencer**: Text-based loop ordering system
